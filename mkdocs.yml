@@ -1,0 +1,403 @@
+site_name: "The Atonement — Four Frameworks"
+site_description: A 19-study biblical investigation examining how four atonement frameworks (sacrificial, covenant-curse, priestly, and substitutionary) work individually and converge in Scripture.
+site_url: "https://redmod79.github.io/atone-website/"
+
+theme:
+  name: material
+  custom_dir: overrides
+  palette:
+    - scheme: default
+      primary: red
+      accent: deep orange
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: red
+      accent: deep orange
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - toc.follow
+  font:
+    text: Roboto
+    code: Roboto Mono
+
+plugins:
+  - search
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra:
+  social:
+    - icon: fontawesome/solid/book-bible
+      link: /
+
+extra_javascript:
+  - javascripts/verse-popup.js
+  - javascripts/study-breadcrumbs.js
+  - javascripts/external-links.js
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Home: index.md
+  - Methodology: methodology.md
+  - "Research Tools & Process": tools.md
+  - Studies:
+
+    # ── Part 1: The Sacrificial System ──
+    - "Part 1 -- The Sacrificial System":
+
+      - "01 -- Blood Application in the Chattat":
+        - studies/atone-01-blood-application-chattat/conclusion-simple.md
+        - Conclusion: studies/atone-01-blood-application-chattat/CONCLUSION.md
+        - Analysis: studies/atone-01-blood-application-chattat/03-analysis.md
+        - Verses: studies/atone-01-blood-application-chattat/02-verses.md
+        - Word Studies: studies/atone-01-blood-application-chattat/04-word-studies.md
+        - Topics: studies/atone-01-blood-application-chattat/01-topics.md
+        - Research Scope: studies/atone-01-blood-application-chattat/PROMPT.md
+        - References: studies/atone-01-blood-application-chattat/00-references.md
+        - Raw Data:
+          - "Grammar References": studies/atone-01-blood-application-chattat/raw-data/grammar-references.md
+          - "Hebrew Parsing": studies/atone-01-blood-application-chattat/raw-data/hebrew-parsing.md
+          - "Nave's Topics": studies/atone-01-blood-application-chattat/raw-data/naves-topics.md
+          - "Cross-Testament Parallels": studies/atone-01-blood-application-chattat/raw-data/parallels.md
+          - "Strong's Lookups": studies/atone-01-blood-application-chattat/raw-data/strongs-lookups.md
+      - "02 -- Hilasterion: Propitiation or Expiation?":
+        - studies/atone-02-hilasterion-propitiation/conclusion-simple.md
+        - Conclusion: studies/atone-02-hilasterion-propitiation/CONCLUSION.md
+        - Analysis: studies/atone-02-hilasterion-propitiation/03-analysis.md
+        - Verses: studies/atone-02-hilasterion-propitiation/02-verses.md
+        - Word Studies: studies/atone-02-hilasterion-propitiation/04-word-studies.md
+        - Topics: studies/atone-02-hilasterion-propitiation/01-topics.md
+        - Research Scope: studies/atone-02-hilasterion-propitiation/PROMPT.md
+        - References: studies/atone-02-hilasterion-propitiation/00-references.md
+        - Raw Data:
+          - "Concept Context": studies/atone-02-hilasterion-propitiation/raw-data/concept-context.md
+          - "Greek Parsing": studies/atone-02-hilasterion-propitiation/raw-data/greek-parsing.md
+          - "Hebrew Parsing": studies/atone-02-hilasterion-propitiation/raw-data/hebrew-parsing.md
+          - "Nave's Topics": studies/atone-02-hilasterion-propitiation/raw-data/naves-topics.md
+          - "Cross-Testament Parallels": studies/atone-02-hilasterion-propitiation/raw-data/parallels.md
+          - "Strong's Lookups": studies/atone-02-hilasterion-propitiation/raw-data/strongs-lookups.md
+      - "03 -- Outside the Gate: Hebrews and the Chattat":
+        - studies/atone-03-outside-the-gate/conclusion-simple.md
+        - Conclusion: studies/atone-03-outside-the-gate/CONCLUSION.md
+        - Analysis: studies/atone-03-outside-the-gate/03-analysis.md
+        - Verses: studies/atone-03-outside-the-gate/02-verses.md
+        - Word Studies: studies/atone-03-outside-the-gate/04-word-studies.md
+        - Topics: studies/atone-03-outside-the-gate/01-topics.md
+        - Research Scope: studies/atone-03-outside-the-gate/PROMPT.md
+        - References: studies/atone-03-outside-the-gate/00-references.md
+        - Raw Data:
+          - "Concept Context": studies/atone-03-outside-the-gate/raw-data/concept-context.md
+          - "Existing Studies": studies/atone-03-outside-the-gate/raw-data/existing-studies.md
+          - "Greek Parsing": studies/atone-03-outside-the-gate/raw-data/greek-parsing.md
+          - "Hebrew Parsing": studies/atone-03-outside-the-gate/raw-data/hebrew-parsing.md
+          - "Nave's Topics": studies/atone-03-outside-the-gate/raw-data/naves-topics.md
+          - "Cross-Testament Parallels": studies/atone-03-outside-the-gate/raw-data/parallels.md
+      - "04 -- The Asham (Guilt Offering)":
+        - studies/atone-04-asham-guilt-offering/conclusion-simple.md
+        - Conclusion: studies/atone-04-asham-guilt-offering/CONCLUSION.md
+        - Analysis: studies/atone-04-asham-guilt-offering/03-analysis.md
+        - Verses: studies/atone-04-asham-guilt-offering/02-verses.md
+        - Word Studies: studies/atone-04-asham-guilt-offering/04-word-studies.md
+        - Topics: studies/atone-04-asham-guilt-offering/01-topics.md
+        - Research Scope: studies/atone-04-asham-guilt-offering/PROMPT.md
+        - References: studies/atone-04-asham-guilt-offering/00-references.md
+        - Raw Data:
+          - "Concept Context": studies/atone-04-asham-guilt-offering/raw-data/concept-context.md
+          - "Existing Studies": studies/atone-04-asham-guilt-offering/raw-data/existing-studies.md
+          - "Hebrew Parsing": studies/atone-04-asham-guilt-offering/raw-data/hebrew-parsing.md
+          - "Nave's Topics": studies/atone-04-asham-guilt-offering/raw-data/naves-topics.md
+          - "Cross-Testament Parallels": studies/atone-04-asham-guilt-offering/raw-data/parallels.md
+          - "Strong's Lookups": studies/atone-04-asham-guilt-offering/raw-data/strongs-lookups.md
+      - "05 -- The Servant's Death as Asham (Isa 53)":
+        - studies/atone-05-servant-asham-isaiah-53/conclusion-simple.md
+        - Conclusion: studies/atone-05-servant-asham-isaiah-53/CONCLUSION.md
+        - Analysis: studies/atone-05-servant-asham-isaiah-53/03-analysis.md
+        - Verses: studies/atone-05-servant-asham-isaiah-53/02-verses.md
+        - Word Studies: studies/atone-05-servant-asham-isaiah-53/04-word-studies.md
+        - Topics: studies/atone-05-servant-asham-isaiah-53/01-topics.md
+        - Research Scope: studies/atone-05-servant-asham-isaiah-53/PROMPT.md
+        - References: studies/atone-05-servant-asham-isaiah-53/00-references.md
+        - Raw Data:
+          - "Grammar References": studies/atone-05-servant-asham-isaiah-53/raw-data/grammar-references.md
+          - "Greek Parsing": studies/atone-05-servant-asham-isaiah-53/raw-data/greek-parsing.md
+          - "Hebrew Parsing": studies/atone-05-servant-asham-isaiah-53/raw-data/hebrew-parsing.md
+          - "Nave's Topics": studies/atone-05-servant-asham-isaiah-53/raw-data/naves-topics.md
+          - "Cross-Testament Parallels": studies/atone-05-servant-asham-isaiah-53/raw-data/parallels.md
+          - "Strong's Lookups": studies/atone-05-servant-asham-isaiah-53/raw-data/strongs-lookups.md
+      - "06 -- The Asham's Invisibility in the NT":
+        - studies/atone-06-asham-in-the-nt/conclusion-simple.md
+        - Conclusion: studies/atone-06-asham-in-the-nt/CONCLUSION.md
+        - Analysis: studies/atone-06-asham-in-the-nt/03-analysis.md
+        - Verses: studies/atone-06-asham-in-the-nt/02-verses.md
+        - Word Studies: studies/atone-06-asham-in-the-nt/04-word-studies.md
+        - Topics: studies/atone-06-asham-in-the-nt/01-topics.md
+        - Research Scope: studies/atone-06-asham-in-the-nt/PROMPT.md
+        - References: studies/atone-06-asham-in-the-nt/00-references.md
+        - Raw Data:
+          - "Concept Context": studies/atone-06-asham-in-the-nt/raw-data/concept-context.md
+          - "Existing Studies": studies/atone-06-asham-in-the-nt/raw-data/existing-studies.md
+          - "Greek Parsing": studies/atone-06-asham-in-the-nt/raw-data/greek-parsing.md
+          - "Nave's Topics": studies/atone-06-asham-in-the-nt/raw-data/naves-topics.md
+          - "Cross-Testament Parallels": studies/atone-06-asham-in-the-nt/raw-data/parallels.md
+          - "Strong's Lookups": studies/atone-06-asham-in-the-nt/raw-data/strongs-lookups.md
+
+    # ── Part 2: Covenant and Curse ──
+    - "Part 2 -- Covenant and Curse":
+
+      - "07 -- The Blessing-Curse Covenant":
+        - studies/atone-07-blessing-curse-covenant/conclusion-simple.md
+        - Conclusion: studies/atone-07-blessing-curse-covenant/CONCLUSION.md
+        - Analysis: studies/atone-07-blessing-curse-covenant/03-analysis.md
+        - Verses: studies/atone-07-blessing-curse-covenant/02-verses.md
+        - Word Studies: studies/atone-07-blessing-curse-covenant/04-word-studies.md
+        - Topics: studies/atone-07-blessing-curse-covenant/01-topics.md
+        - Research Scope: studies/atone-07-blessing-curse-covenant/PROMPT.md
+        - References: studies/atone-07-blessing-curse-covenant/00-references.md
+        - Raw Data:
+          - "Concept Context": studies/atone-07-blessing-curse-covenant/raw-data/concept-context.md
+          - "Grammar References": studies/atone-07-blessing-curse-covenant/raw-data/grammar-references.md
+          - "Greek Parsing": studies/atone-07-blessing-curse-covenant/raw-data/greek-parsing.md
+          - "Hebrew Parsing": studies/atone-07-blessing-curse-covenant/raw-data/hebrew-parsing.md
+          - "Nave's Topics": studies/atone-07-blessing-curse-covenant/raw-data/naves-topics.md
+      - "08 -- Galatians 3: Curse to Adoption":
+        - studies/atone-08-galatians-curse-to-adoption/conclusion-simple.md
+        - Conclusion: studies/atone-08-galatians-curse-to-adoption/CONCLUSION.md
+        - Analysis: studies/atone-08-galatians-curse-to-adoption/03-analysis.md
+        - Verses: studies/atone-08-galatians-curse-to-adoption/02-verses.md
+        - Word Studies: studies/atone-08-galatians-curse-to-adoption/04-word-studies.md
+        - Topics: studies/atone-08-galatians-curse-to-adoption/01-topics.md
+        - Research Scope: studies/atone-08-galatians-curse-to-adoption/PROMPT.md
+        - References: studies/atone-08-galatians-curse-to-adoption/00-references.md
+        - Raw Data:
+          - "Concept Context": studies/atone-08-galatians-curse-to-adoption/raw-data/concept-context.md
+          - "Existing Studies": studies/atone-08-galatians-curse-to-adoption/raw-data/existing-studies.md
+          - "Grammar References": studies/atone-08-galatians-curse-to-adoption/raw-data/grammar-references.md
+          - "Greek Parsing": studies/atone-08-galatians-curse-to-adoption/raw-data/greek-parsing.md
+          - "Nave's Topics": studies/atone-08-galatians-curse-to-adoption/raw-data/naves-topics.md
+          - "Strong's Lookups": studies/atone-08-galatians-curse-to-adoption/raw-data/strongs-lookups.md
+      - "09 -- Hanging on a Tree":
+        - studies/atone-09-hanging-on-a-tree/conclusion-simple.md
+        - Conclusion: studies/atone-09-hanging-on-a-tree/CONCLUSION.md
+        - Analysis: studies/atone-09-hanging-on-a-tree/03-analysis.md
+        - Verses: studies/atone-09-hanging-on-a-tree/02-verses.md
+        - Word Studies: studies/atone-09-hanging-on-a-tree/04-word-studies.md
+        - Topics: studies/atone-09-hanging-on-a-tree/01-topics.md
+        - Research Scope: studies/atone-09-hanging-on-a-tree/PROMPT.md
+        - References: studies/atone-09-hanging-on-a-tree/00-references.md
+        - Raw Data:
+          - "Concept Context": studies/atone-09-hanging-on-a-tree/raw-data/concept-context.md
+          - "Greek Parsing": studies/atone-09-hanging-on-a-tree/raw-data/greek-parsing.md
+          - "Hebrew Parsing": studies/atone-09-hanging-on-a-tree/raw-data/hebrew-parsing.md
+          - "Nave's Topics": studies/atone-09-hanging-on-a-tree/raw-data/naves-topics.md
+          - "Cross-Testament Parallels": studies/atone-09-hanging-on-a-tree/raw-data/parallels.md
+          - "Strong's Lookups": studies/atone-09-hanging-on-a-tree/raw-data/strongs-lookups.md
+
+    # ── Part 3: Priestly Ministry ──
+    - "Part 3 -- Priestly Ministry":
+
+      - "10 -- Priestly Garments and Sin-Bearing":
+        - studies/atone-10-priestly-garments-sin-bearing/conclusion-simple.md
+        - Conclusion: studies/atone-10-priestly-garments-sin-bearing/CONCLUSION.md
+        - Analysis: studies/atone-10-priestly-garments-sin-bearing/03-analysis.md
+        - Verses: studies/atone-10-priestly-garments-sin-bearing/02-verses.md
+        - Word Studies: studies/atone-10-priestly-garments-sin-bearing/04-word-studies.md
+        - Topics: studies/atone-10-priestly-garments-sin-bearing/01-topics.md
+        - Research Scope: studies/atone-10-priestly-garments-sin-bearing/PROMPT.md
+        - References: studies/atone-10-priestly-garments-sin-bearing/00-references.md
+        - Raw Data:
+          - "Grammar References": studies/atone-10-priestly-garments-sin-bearing/raw-data/grammar-references.md
+          - "Greek Parsing": studies/atone-10-priestly-garments-sin-bearing/raw-data/greek-parsing.md
+          - "Hebrew Parsing": studies/atone-10-priestly-garments-sin-bearing/raw-data/hebrew-parsing.md
+          - "Nave's Topics": studies/atone-10-priestly-garments-sin-bearing/raw-data/naves-topics.md
+          - "Cross-Testament Parallels": studies/atone-10-priestly-garments-sin-bearing/raw-data/parallels.md
+          - "Strong's Lookups": studies/atone-10-priestly-garments-sin-bearing/raw-data/strongs-lookups.md
+      - "11 -- Christ's Present Intercession":
+        - studies/atone-11-christs-intercession/conclusion-simple.md
+        - Conclusion: studies/atone-11-christs-intercession/CONCLUSION.md
+        - Analysis: studies/atone-11-christs-intercession/03-analysis.md
+        - Verses: studies/atone-11-christs-intercession/02-verses.md
+        - Word Studies: studies/atone-11-christs-intercession/04-word-studies.md
+        - Topics: studies/atone-11-christs-intercession/01-topics.md
+        - Research Scope: studies/atone-11-christs-intercession/PROMPT.md
+        - References: studies/atone-11-christs-intercession/00-references.md
+        - Raw Data:
+          - "Greek Parsing": studies/atone-11-christs-intercession/raw-data/greek-parsing.md
+          - "Hebrew Parsing": studies/atone-11-christs-intercession/raw-data/hebrew-parsing.md
+          - "Nave's Topics": studies/atone-11-christs-intercession/raw-data/naves-topics.md
+          - "Cross-Testament Parallels": studies/atone-11-christs-intercession/raw-data/parallels.md
+          - "Strong's Lookups": studies/atone-11-christs-intercession/raw-data/strongs-lookups.md
+      - "12 -- Hebrews 9-10: The Complete Argument":
+        - studies/atone-12-hebrews-9-10-argument/conclusion-simple.md
+        - Conclusion: studies/atone-12-hebrews-9-10-argument/CONCLUSION.md
+        - Analysis: studies/atone-12-hebrews-9-10-argument/03-analysis.md
+        - Verses: studies/atone-12-hebrews-9-10-argument/02-verses.md
+        - Word Studies: studies/atone-12-hebrews-9-10-argument/04-word-studies.md
+        - Topics: studies/atone-12-hebrews-9-10-argument/01-topics.md
+        - Research Scope: studies/atone-12-hebrews-9-10-argument/PROMPT.md
+        - References: studies/atone-12-hebrews-9-10-argument/00-references.md
+        - Raw Data:
+          - "Grammar References": studies/atone-12-hebrews-9-10-argument/raw-data/grammar-references.md
+          - "Greek Parsing": studies/atone-12-hebrews-9-10-argument/raw-data/greek-parsing.md
+          - "Nave's Topics": studies/atone-12-hebrews-9-10-argument/raw-data/naves-topics.md
+          - "Cross-Testament Parallels": studies/atone-12-hebrews-9-10-argument/raw-data/parallels.md
+          - "Strong's Lookups": studies/atone-12-hebrews-9-10-argument/raw-data/strongs-lookups.md
+
+    # ── Part 4: NT Convergence Passages ──
+    - "Part 4 -- NT Convergence Passages":
+
+      - "13 -- Isaiah 53: Woven Frameworks":
+        - studies/atone-13-isaiah-53-frameworks/conclusion-simple.md
+        - Conclusion: studies/atone-13-isaiah-53-frameworks/CONCLUSION.md
+        - Analysis: studies/atone-13-isaiah-53-frameworks/03-analysis.md
+        - Verses: studies/atone-13-isaiah-53-frameworks/02-verses.md
+        - Word Studies: studies/atone-13-isaiah-53-frameworks/04-word-studies.md
+        - Topics: studies/atone-13-isaiah-53-frameworks/01-topics.md
+        - Research Scope: studies/atone-13-isaiah-53-frameworks/PROMPT.md
+        - References: studies/atone-13-isaiah-53-frameworks/00-references.md
+        - Raw Data:
+          - "Concept Context": studies/atone-13-isaiah-53-frameworks/raw-data/concept-context.md
+          - "Grammar References": studies/atone-13-isaiah-53-frameworks/raw-data/grammar-references.md
+          - "Greek Parsing": studies/atone-13-isaiah-53-frameworks/raw-data/greek-parsing.md
+          - "Hebrew Parsing": studies/atone-13-isaiah-53-frameworks/raw-data/hebrew-parsing.md
+          - "Nave's Topics": studies/atone-13-isaiah-53-frameworks/raw-data/naves-topics.md
+          - "Cross-Testament Parallels": studies/atone-13-isaiah-53-frameworks/raw-data/parallels.md
+          - "Strong's Lookups": studies/atone-13-isaiah-53-frameworks/raw-data/strongs-lookups.md
+      - "14 -- Peter's Atonement Layers (1 Peter)":
+        - studies/atone-14-peter-atonement-layers/conclusion-simple.md
+        - Conclusion: studies/atone-14-peter-atonement-layers/CONCLUSION.md
+        - Analysis: studies/atone-14-peter-atonement-layers/03-analysis.md
+        - Verses: studies/atone-14-peter-atonement-layers/02-verses.md
+        - Word Studies: studies/atone-14-peter-atonement-layers/04-word-studies.md
+        - Topics: studies/atone-14-peter-atonement-layers/01-topics.md
+        - Research Scope: studies/atone-14-peter-atonement-layers/PROMPT.md
+        - References: studies/atone-14-peter-atonement-layers/00-references.md
+        - Raw Data:
+          - "Grammar References": studies/atone-14-peter-atonement-layers/raw-data/grammar-references.md
+          - "Greek Parsing": studies/atone-14-peter-atonement-layers/raw-data/greek-parsing.md
+          - "Hebrew Parsing": studies/atone-14-peter-atonement-layers/raw-data/hebrew-parsing.md
+          - "Nave's Topics": studies/atone-14-peter-atonement-layers/raw-data/naves-topics.md
+          - "Cross-Testament Parallels": studies/atone-14-peter-atonement-layers/raw-data/parallels.md
+          - "Strong's Lookups": studies/atone-14-peter-atonement-layers/raw-data/strongs-lookups.md
+      - "15 -- Romans 3:21-26: Theological Structure":
+        - studies/atone-15-romans-3-structure/conclusion-simple.md
+        - Conclusion: studies/atone-15-romans-3-structure/CONCLUSION.md
+        - Analysis: studies/atone-15-romans-3-structure/03-analysis.md
+        - Verses: studies/atone-15-romans-3-structure/02-verses.md
+        - Word Studies: studies/atone-15-romans-3-structure/04-word-studies.md
+        - Topics: studies/atone-15-romans-3-structure/01-topics.md
+        - Research Scope: studies/atone-15-romans-3-structure/PROMPT.md
+        - References: studies/atone-15-romans-3-structure/00-references.md
+        - Raw Data:
+          - "Concept Context": studies/atone-15-romans-3-structure/raw-data/concept-context.md
+          - "Grammar References": studies/atone-15-romans-3-structure/raw-data/grammar-references.md
+          - "Greek Parsing": studies/atone-15-romans-3-structure/raw-data/greek-parsing.md
+          - "Hebrew Parsing": studies/atone-15-romans-3-structure/raw-data/hebrew-parsing.md
+          - "Nave's Topics": studies/atone-15-romans-3-structure/raw-data/naves-topics.md
+          - "Cross-Testament Parallels": studies/atone-15-romans-3-structure/raw-data/parallels.md
+          - "Strong's Lookups": studies/atone-15-romans-3-structure/raw-data/strongs-lookups.md
+
+    # ── Part 5: Integration and Application ──
+    - "Part 5 -- Integration and Application":
+
+      - "16 -- Which Frameworks Ground Justification?":
+        - studies/atone-16-justification-frameworks/conclusion-simple.md
+        - Conclusion: studies/atone-16-justification-frameworks/CONCLUSION.md
+        - Analysis: studies/atone-16-justification-frameworks/03-analysis.md
+        - Verses: studies/atone-16-justification-frameworks/02-verses.md
+        - Word Studies: studies/atone-16-justification-frameworks/04-word-studies.md
+        - Topics: studies/atone-16-justification-frameworks/01-topics.md
+        - Research Scope: studies/atone-16-justification-frameworks/PROMPT.md
+        - References: studies/atone-16-justification-frameworks/00-references.md
+        - Raw Data:
+          - "Concept Context": studies/atone-16-justification-frameworks/raw-data/concept-context.md
+          - "Grammar References": studies/atone-16-justification-frameworks/raw-data/grammar-references.md
+          - "Greek Parsing": studies/atone-16-justification-frameworks/raw-data/greek-parsing.md
+          - "Hebrew Parsing": studies/atone-16-justification-frameworks/raw-data/hebrew-parsing.md
+          - "Nave's Topics": studies/atone-16-justification-frameworks/raw-data/naves-topics.md
+          - "Cross-Testament Parallels": studies/atone-16-justification-frameworks/raw-data/parallels.md
+          - "Strong's Lookups": studies/atone-16-justification-frameworks/raw-data/strongs-lookups.md
+      - "17 -- The Day of Atonement Integration":
+        - studies/atone-17-doa-integration/conclusion-simple.md
+        - Conclusion: studies/atone-17-doa-integration/CONCLUSION.md
+        - Analysis: studies/atone-17-doa-integration/03-analysis.md
+        - Verses: studies/atone-17-doa-integration/02-verses.md
+        - Word Studies: studies/atone-17-doa-integration/04-word-studies.md
+        - Topics: studies/atone-17-doa-integration/01-topics.md
+        - Research Scope: studies/atone-17-doa-integration/PROMPT.md
+        - References: studies/atone-17-doa-integration/00-references.md
+        - Raw Data:
+          - "Concept Context": studies/atone-17-doa-integration/raw-data/concept-context.md
+          - "Grammar References": studies/atone-17-doa-integration/raw-data/grammar-references.md
+          - "Greek Parsing": studies/atone-17-doa-integration/raw-data/greek-parsing.md
+          - "Hebrew Parsing": studies/atone-17-doa-integration/raw-data/hebrew-parsing.md
+          - "Nave's Topics": studies/atone-17-doa-integration/raw-data/naves-topics.md
+          - "Cross-Testament Parallels": studies/atone-17-doa-integration/raw-data/parallels.md
+          - "Strong's Lookups": studies/atone-17-doa-integration/raw-data/strongs-lookups.md
+      - "18 -- Assurance, Prayer, and Repentance":
+        - studies/atone-18-assurance-prayer-repentance/conclusion-simple.md
+        - Conclusion: studies/atone-18-assurance-prayer-repentance/CONCLUSION.md
+        - Analysis: studies/atone-18-assurance-prayer-repentance/03-analysis.md
+        - Verses: studies/atone-18-assurance-prayer-repentance/02-verses.md
+        - Word Studies: studies/atone-18-assurance-prayer-repentance/04-word-studies.md
+        - Topics: studies/atone-18-assurance-prayer-repentance/01-topics.md
+        - Research Scope: studies/atone-18-assurance-prayer-repentance/PROMPT.md
+        - References: studies/atone-18-assurance-prayer-repentance/00-references.md
+        - Raw Data:
+          - "Concept Context": studies/atone-18-assurance-prayer-repentance/raw-data/concept-context.md
+          - "Greek Parsing": studies/atone-18-assurance-prayer-repentance/raw-data/greek-parsing.md
+          - "Hebrew Parsing": studies/atone-18-assurance-prayer-repentance/raw-data/hebrew-parsing.md
+          - "Nave's Topics": studies/atone-18-assurance-prayer-repentance/raw-data/naves-topics.md
+          - "Cross-Testament Parallels": studies/atone-18-assurance-prayer-repentance/raw-data/parallels.md
+          - "Strong's Lookups": studies/atone-18-assurance-prayer-repentance/raw-data/strongs-lookups.md
+      - "19 -- The Complete Path of Sin and the Two Goats":
+        - studies/atone-19-sin-path-two-goats/conclusion-simple.md
+        - Conclusion: studies/atone-19-sin-path-two-goats/CONCLUSION.md
+        - Analysis: studies/atone-19-sin-path-two-goats/03-analysis.md
+        - Verses: studies/atone-19-sin-path-two-goats/02-verses.md
+        - Word Studies: studies/atone-19-sin-path-two-goats/04-word-studies.md
+        - Topics: studies/atone-19-sin-path-two-goats/01-topics.md
+        - Research Scope: studies/atone-19-sin-path-two-goats/PROMPT.md
+        - References: studies/atone-19-sin-path-two-goats/00-references.md
+        - Raw Data:
+          - "Concept Context": studies/atone-19-sin-path-two-goats/raw-data/concept-context.md
+          - "Grammar References": studies/atone-19-sin-path-two-goats/raw-data/grammar-references.md
+          - "Greek Parsing": studies/atone-19-sin-path-two-goats/raw-data/greek-parsing.md
+          - "Hebrew Parsing": studies/atone-19-sin-path-two-goats/raw-data/hebrew-parsing.md
+          - "Nave's Topics": studies/atone-19-sin-path-two-goats/raw-data/naves-topics.md
+          - "Cross-Testament Parallels": studies/atone-19-sin-path-two-goats/raw-data/parallels.md
+          - "Strong's Lookups": studies/atone-19-sin-path-two-goats/raw-data/strongs-lookups.md
+          - "Verse Context": studies/atone-19-sin-path-two-goats/raw-data/verse-context.md
+
